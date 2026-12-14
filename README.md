@@ -30,3 +30,16 @@ Clips saved in `output/` directory.
 - Cuts multiple clips efficiently with FFmpeg
 - Progress bars
 - Logging
+
+
+## ANother Cliiper of movie auto 
+
+python3 clip_hunter.py "https://youtu.be/d4o8feCzTFU" \
+  --mode keywords \
+  --lang hi \
+  --keywords-file keywords.txt \
+  --max-clips 6 \
+  --shorts-916 \
+  --delogo 25:25:180:120 \
+  --wm-pos bottom-right \
+  --wm-alpha 0.75
